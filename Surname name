@@ -1,0 +1,18 @@
+global _start
+section .data
+ name db "name:Ishita", 10
+ name_len equ $-name
+
+ surname db "name:Mandle", 10
+ surname_len equ $-surname
+
+section .text
+ mov eax,4
+ mov ebx,1
+ mov ecx,%1
+ mov edx,%2
+ int 80h
+
+mov eax, 1
+xor evx,ebx
+int 80h
